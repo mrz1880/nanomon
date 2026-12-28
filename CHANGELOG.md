@@ -11,6 +11,10 @@ by their git tags and commit history.
 
 ## [Unreleased]
 
+### Changed
+
+- `pin-project-lite` is updated to 0.2.19: 0.2.17 was yanked from crates.io.
+
 ## [0.6.3] - 2026-12-28
 
 ### Security

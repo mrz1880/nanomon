@@ -11,6 +11,22 @@ by their git tags and commit history.
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-28
+
+### Security
+
+- `serde_json` is updated to 1.0.157, which fixes three advisories. The one that
+  reaches NanoMon is a stack overflow on crafted JSON
+  ([RUSTSEC-2026-0650](https://rustsec.org/advisories/RUSTSEC-2026-0650)): a
+  hostile target listed in `NANOMON_SCRAPE_URLS` could crash the process. The
+  others are
+  [RUSTSEC-2026-0649](https://rustsec.org/advisories/RUSTSEC-2026-0649) and
+  [RUSTSEC-2026-0659](https://rustsec.org/advisories/RUSTSEC-2026-0659).
+
+### Changed
+
+- Dependencies: tokio 1.55, jiff 1.1, nix 0.32.
+
 ## [0.6.2] - 2026-11-24
 
 ### Security
@@ -89,7 +105,8 @@ by their git tags and commit history.
 - Dependabot replaces Renovate for dependency updates, including the Dockerfile
   base images.
 
-[Unreleased]: https://github.com/mrz1880/nanomon/compare/v0.6.2...HEAD
+[Unreleased]: https://github.com/mrz1880/nanomon/compare/v0.6.3...HEAD
+[0.6.3]: https://github.com/mrz1880/nanomon/compare/v0.6.2...v0.6.3
 [0.6.2]: https://github.com/mrz1880/nanomon/compare/v0.6.1...v0.6.2
 [0.6.1]: https://github.com/mrz1880/nanomon/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/mrz1880/nanomon/compare/v0.5.0...v0.6.0
